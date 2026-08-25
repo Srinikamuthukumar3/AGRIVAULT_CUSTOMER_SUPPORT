@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AGRIVAULT by OHMIES – Customer Support</title>
+<meta name="description" content="Get support, find answers, and resolve issues with your AGRIVAULT smart cold storage system.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="site-header" id="top">
+  <div class="nav-wrap">
+    <a href="#top" class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20 3C20 3 8 12 8 22C8 29.2 13.4 35 20 35C26.6 35 32 29.2 32 22C32 12 20 3 20 3Z" fill="#1B4332"/>
+          <path d="M20 10V28M20 15L15 19M20 20L25 24" stroke="#F4B942" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand-text">AGRIVAULT <em>by OHMIES</em></span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#top">Home</a>
+      <a href="#help-center">Help Center</a>
+      <a href="#faqs">FAQs</a>
+      <a href="#contact">Contact Support</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-field" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <p class="eyebrow">Support Center</p>
+    <h1>How can we help you?</h1>
+    <p class="hero-sub">Get support, find answers, and resolve issues with your AGRIVAULT system.</p>
+
+    <form class="search-form" id="searchForm" role="search">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+        <path d="M21 21L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <input type="text" id="searchInput" placeholder="Search for help, troubleshooting guides, or common issues..." autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+
+    <div id="searchResults" class="search-results" hidden>
+      <div class="search-results-head">
+        <span id="searchResultsCount"></span>
+        <button type="button" id="clearSearch" class="text-btn">Clear</button>
+      </div>
+      <ul id="searchResultsList"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== QUICK HELP ===== -->
+<section class="quick-help">
+  <div class="section-inner">
+    <h2 class="quick-help-title">Quick help</h2>
+    <div class="quick-grid" id="quickHelpGrid">
+      <button class="quick-btn" data-quick="offline">
+        <span class="qb-icon">📡</span> My device is offline
+      </button>
+      <button class="quick-btn" data-quick="wifi">
+        <span class="qb-icon">📶</span> I have a Wi‑Fi issue
+      </button>
+      <button class="quick-btn" data-quick="sensor">
+        <span class="qb-icon">🌡️</span> My sensor is not responding
+      </button>
+      <button class="quick-btn" data-quick="cooling">
+        <span class="qb-icon">❄️</span> Cooling system is not working
+      </button>
+      <button class="quick-btn" data-quick="solar">
+        <span class="qb-icon">☀️</span> I have a solar or battery issue
+      </button>
+      <button class="quick-btn" data-quick="alerts">
+        <span class="qb-icon">🔔</span> I am not receiving alerts
+      </button>
+    </div>
+    <div id="quickHelpAnswer" class="quick-answer" hidden></div>
+  </div>
+</section>
+
+<!-- ===== HELP CATEGORIES ===== -->
+<section class="help-center" id="help-center">
+  <div class="section-inner">
+    <p class="eyebrow eyebrow-dark">Help Center</p>
+    <h2>Browse support topics</h2>
+    <p class="section-sub">Pick a category to find step-by-step guidance for your AGRIVAULT unit.</p>
+
+    <div class="category-grid" id="categoryGrid">
+
+      <article class="cat-card" data-cat="getting-started">
+        <div class="cat-icon">🌱</div>
+        <h3>Getting Started</h3>
+        <ul>
+          <li>Setting up AGRIVAULT</li>
+          <li>Connecting the system</li>
+          <li>First-time configuration</li>
+          <li>Understanding the basic system</li>
+        </ul>
+      </article>
+
+      <article class="cat-card" data-cat="connectivity">
+        <div class="cat-icon">📶</div>
+        <h3>Device &amp; Connectivity</h3>
+        <ul>
+          <li>Device not connecting</li>
+          <li>Wi-Fi connection issues</li>
+          <li>Device showing offline</li>
+          <li>Connection troubleshooting</li>
+        </ul>
+      </article>
+
+      <article class="cat-card" data-cat="sensors">
+        <div class="cat-icon">🌡️</div>
+        <h3>Sensors &amp; Hardware</h3>
+        <ul>
+          <li>Sensor not responding</li>
+          <li>Incorrect readings</li>
+          <li>Hardware connection issues</li>
+          <li>Basic troubleshooting</li>
+        </ul>
+      </article>
+
+      <article class="cat-card" data-cat="cooling">
+        <div class="cat-icon">❄️</div>
+        <h3>Cooling System</h3>
+        <ul>
+          <li>Cooling system not working</li>
+          <li>System not responding</li>
+          <li>Automatic operation issues</li>
+          <li>Basic cooling troubleshooting</li>
+        </ul>
+      </article>
+
+      <article class="cat-card" data-cat="solar">
+        <div class="cat-icon">☀️</div>
+        <h3>Solar &amp; Power</h3>
+        <ul>
+          <li>Solar power questions</li>
+          <li>Battery backup questions</li>
+          <li>Power-related issues</li>
+          <li>System power troubleshooting</li>
+        </ul>
+      </article>
+
+      <article class="cat-card" data-cat="alerts">
+        <div class="cat-icon">🔔</div>
+        <h3>Alerts &amp; Notifications</h3>
+        <ul>
+          <li>Not receiving alerts</li>
+          <li>Understanding warning notifications</li>
+          <li>Alert-related issues</li>
+        </ul>
+      </article>
+
+      <article class="cat-card" data-cat="general">
+        <div class="cat-icon">💬</div>
+        <h3>General Support</h3>
+        <ul>
+          <li>General product questions</li>
+          <li>Feature-related questions</li>
+          <li>Feedback</li>
+          <li>Other issues</li>
+        </ul>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq-section" id="faqs">
+  <div class="section-inner">
+    <p class="eyebrow eyebrow-dark">FAQs</p>
+    <h2>Frequently asked questions</h2>
+
+    <div class="faq-list" id="faqList">
+      <div class="faq-item" data-faq="Getting started">
+        <button class="faq-question" aria-expanded="false">
+          How do I get started with AGRIVAULT?
+          <span class="faq-chevron">⌄</span>
+        </button>
+        <div class="faq-answer">
+          <p>Unbox your AGRIVAULT unit, place it in a shaded, ventilated spot, and connect it to power or let the solar panel charge the battery. Open the AGRIVAULT app, create an account, and follow the guided setup to pair your device. The Getting Started category above walks through each step in detail.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-faq="offline">
+        <button class="faq-question" aria-expanded="false">
+          What should I do if my device is offline?
+          <span class="faq-chevron">⌄</span>
+        </button>
+        <div class="faq-answer">
+          <p>Check that the unit has power and that your Wi‑Fi router is online. Move the unit closer to your router if possible, then restart both the router and the AGRIVAULT device. If it's still offline after 5 minutes, re-run the pairing steps from the app.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-faq="sensor">
+        <button class="faq-question" aria-expanded="false">
+          Why is my sensor not responding?
+          <span class="faq-chevron">⌄</span>
+        </button>
+        <div class="faq-answer">
+          <p>A non-responsive sensor is usually caused by a loose connection or condensation build-up. Power the unit off, gently check the sensor cable is seated, dry any moisture, and power back on. If the issue continues, submit a support request below.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-faq="cooling">
+        <button class="faq-question" aria-expanded="false">
+          What should I do if the cooling system is not working?
+          <span class="faq-chevron">⌄</span>
+        </button>
+        <div class="faq-answer">
+          <p>Confirm the unit is powered and the door seal is closing fully — an open seal is the most common cause. Give the system 10–15 minutes to reach its target temperature after startup. If it's still not cooling, submit a support request with your reference details.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-faq="solar">
+        <button class="faq-question" aria-expanded="false">
+          How does the solar and battery backup system work?
+          <span class="faq-chevron">⌄</span>
+        </button>
+        <div class="faq-answer">
+          <p>The solar panel charges an internal battery during daylight hours, which powers the unit automatically when grid power is unavailable. Keep the panel clean and unshaded for best charging. Low sunlight or a dusty panel are the most common causes of reduced backup time.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-faq="alerts">
+        <button class="faq-question" aria-expanded="false">
+          Why am I not receiving alerts?
+          <span class="faq-chevron">⌄</span>
+        </button>
+        <div class="faq-answer">
+          <p>Alerts are sent through the app, so check that notifications are enabled in your phone settings and that the device is connected to Wi‑Fi. Also confirm the correct phone number and app account are linked to your unit.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-faq="readings">
+        <button class="faq-question" aria-expanded="false">
+          What should I do if the system shows incorrect readings?
+          <span class="faq-chevron">⌄</span>
+        </button>
+        <div class="faq-answer">
+          <p>Incorrect readings are often caused by a sensor that needs recalibration or a brief connectivity hiccup. Restart the unit and wait a few minutes for readings to stabilize. If values still look wrong, let our support team know the exact numbers you're seeing.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-faq="report">
+        <button class="faq-question" aria-expanded="false">
+          How can I report a technical issue?
+          <span class="faq-chevron">⌄</span>
+        </button>
+        <div class="faq-answer">
+          <p>Use the support request form below and select the request type that best matches your issue. Add as much detail as you can, and our team will follow up by email.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-faq="contact">
+        <button class="faq-question" aria-expanded="false">
+          How do I contact AGRIVAULT support?
+          <span class="faq-chevron">⌄</span>
+        </button>
+        <div class="faq-answer">
+          <p>You can reach us anytime through the support request form below, or email us directly at <a href="mailto:reachohmies@gmail.com">reachohmies@gmail.com</a>.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-faq="feedback">
+        <button class="faq-question" aria-expanded="false">
+          Can I submit feedback or suggestions?
+          <span class="faq-chevron">⌄</span>
+        </button>
+        <div class="faq-answer">
+          <p>Absolutely — select "Feedback / Suggestion" as the request type in the form below. We read every submission and use it to improve AGRIVAULT.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT SUPPORT ===== -->
+<section class="contact-section" id="contact">
+  <div class="section-inner contact-grid">
+    <div class="contact-intro">
+      <p class="eyebrow">Still need help?</p>
+      <h2>Our support team is here to help you.</h2>
+      <p>Send us the details of your issue and we'll get back to you as soon as possible. For urgent matters, email us directly.</p>
+      <div class="contact-detail">
+        <span class="cd-icon">✉️</span>
+        <div>
+          <strong>Email support</strong>
+          <a href="mailto:reachohmies@gmail.com">reachohmies@gmail.com</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form-wrap">
+      <form id="supportForm" novalidate>
+        <div class="form-row">
+          <label for="fullName">Full Name *</label>
+          <input type="text" id="fullName" name="from_name" required>
+          <span class="field-error" id="err-fullName"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="from_email" required>
+          <span class="field-error" id="err-email"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone">
+        </div>
+
+        <div class="form-row">
+          <label for="requestType">Type of Request *</label>
+          <select id="requestType" name="request_type" required>
+            <option value="" disabled selected>Select an option</option>
+            <option>Technical Issue</option>
+            <option>Device / Hardware Issue</option>
+            <option>Connectivity Issue</option>
+            <option>Cooling System Issue</option>
+            <option>Sensor Issue</option>
+            <option>Solar / Power Issue</option>
+            <option>Alerts / Notifications</option>
+            <option>General Question</option>
+            <option>Feedback / Suggestion</option>
+            <option>Other</option>
+          </select>
+          <span class="field-error" id="err-requestType"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="subject">Subject *</label>
+          <input type="text" id="subject" name="subject" required>
+          <span class="field-error" id="err-subject"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="message">Describe Your Issue *</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <span class="field-error" id="err-message"></span>
+        </div>
+
+        <button type="submit" id="submitBtn" class="submit-btn">Send Support Request</button>
+
+        <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+      </form>
+
+      <div id="successCard" class="success-card" hidden>
+        <div class="success-check">✓</div>
+        <h3>Support Request Submitted Successfully</h3>
+        <p>Reference ID: <strong id="refId"></strong></p>
+        <p class="muted">Please keep this reference ID for your records.</p>
+        <button type="button" id="newRequestBtn" class="text-btn">Submit another request</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="section-inner footer-grid">
+    <div>
+      <span class="brand-text light">AGRIVAULT <em>by OHMIES</em></span>
+      <p>Smart Storage. Reliable Support.</p>
+      <p class="footer-email">Support Email: <a href="mailto:reachohmies@gmail.com">reachohmies@gmail.com</a></p>
+    </div>
+    <div class="footer-links">
+      <a href="#help-center">Help Center</a>
+      <a href="#faqs">FAQs</a>
+      <a href="#contact">Contact Support</a>
+    </div>
+  </div>
+  <p class="copyright">© 2026 AGRIVAULT by OHMIES. All rights reserved.</p>
+</footer>
+
+<!-- ===== GUIDE MODAL ===== -->
+<div class="guide-overlay" id="guideOverlay" hidden>
+  <div class="guide-modal" role="dialog" aria-modal="true" aria-labelledby="guideModalTitle">
+    <button type="button" class="guide-close" id="guideClose" aria-label="Close guide">✕</button>
+    <p class="eyebrow eyebrow-dark" id="guideModalCat"></p>
+    <h2 id="guideModalTitle"></h2>
+    <div class="guide-topics" id="guideTopics"></div>
+    <div class="guide-footer">
+      <span>Still need help?</span>
+      <a href="#contact" id="guideContactLink">Contact Support →</a>
+    </div>
+  </div>
+</div>
+
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
